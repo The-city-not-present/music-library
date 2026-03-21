@@ -1,1 +1,1 @@
-# music-library
+# open-music-stack
